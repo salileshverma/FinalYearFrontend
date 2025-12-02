@@ -1,0 +1,5 @@
+{
+  "name": "HazardGuard Command Center",
+  "description": "A real-time hazard detection and alert management dashboard interacting with the HazardGuard FastAPI backend.",
+  "requestFramePermissions": []
+}
